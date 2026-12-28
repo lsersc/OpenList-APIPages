@@ -7,7 +7,7 @@
     "nodejs_compat"
   ],
   "vars": {
-    "MAIN_URLS": "api.example.com",
+    "MAIN_URLS": "op-api.iisckpor.eu.org",
     "PROXY_API": "",
     "onedrive_uid": "*****************************",
     "onedrive_key": "*****************************",
